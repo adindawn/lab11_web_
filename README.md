@@ -1,1 +1,14 @@
-# lab11_web_
+# PRALTIKUM 11: PHP OOP LANJUTAN 
+
+Nama : ADINDA AULIA NABILA PUTRI
+
+Nim : 312410309
+
+Kelas : TI.24.A.4  
+
+
+# STRUKTUR FOLDER 
+
+
+
+
