@@ -47,3 +47,8 @@ Membuat file dengan nama ```config.php```. File ini digunakan sebagai tempat unt
 # MEMBUAT FILE index.php 
 
 
+
+
+# Praktikum 12: Autentikasi dan Session 
+
+
